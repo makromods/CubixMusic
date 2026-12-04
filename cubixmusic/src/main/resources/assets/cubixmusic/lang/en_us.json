@@ -1,0 +1,20 @@
+{
+  "key.cubixmusic.open": "Open Cubix Music",
+  "key.category.cubixmusic.general": "Cubix Music",
+
+  "cubixmusic.gui.title": "Cubix Music",
+  "cubixmusic.gui.home": "Home",
+  "cubixmusic.gui.search": "Search",
+  "cubixmusic.gui.library": "Library",
+  "cubixmusic.gui.playlists": "Playlists",
+  "cubixmusic.gui.now_playing": "Now Playing",
+  "cubixmusic.gui.downloads": "Downloads",
+  "cubixmusic.gui.settings": "Settings",
+  "cubixmusic.gui.lyrics": "Lyrics",
+  "cubixmusic.gui.equalizer": "Equalizer",
+
+  "cubixmusic.status.welcome": "Welcome to Cubix Music",
+  "cubixmusic.status.searching": "Searching...",
+  "cubixmusic.status.no_results": "No results found",
+  "cubixmusic.status.playing": "Playing"
+}

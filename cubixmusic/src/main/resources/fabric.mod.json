@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "cubixmusic",
+	"version": "${version}",
+	"name": "Cubix Music",
+	"description": "Your Music. Your Minecraft. Your Cubix. A complete multi-platform music player for Minecraft.",
+	"authors": [
+		"MakronDX"
+	],
+	"contact": {
+		"homepage": "https://github.com/MakronDX/cubixmusic",
+		"sources": "https://github.com/MakronDX/cubixmusic"
+	},
+	"license": "MIT",
+	"icon": "assets/cubixmusic/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.makrondx.cubixmusic.CubixMusic"
+		],
+		"client": [
+			"com.makrondx.cubixmusic.CubixMusicClient"
+		]
+	},
+	"mixins": [
+		"cubixmusic.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
